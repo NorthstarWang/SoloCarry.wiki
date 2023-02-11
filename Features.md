@@ -1,4 +1,4 @@
-## User
+# User
 ### Authentication through Google.
 ### View user-relative statistics/ profiles
 
