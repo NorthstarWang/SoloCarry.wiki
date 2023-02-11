@@ -2,13 +2,13 @@
 ### Authentication through Google.
 ### View user-relative statistics/ profiles
 
-## Friends System
+# Friends System
 ### Searching friends by using usernames.
 
-## Invitation System
+# Invitation System
 
-## Chat System
+# Chat System
 
-## QR Code System
+# QR Code System
 
-## Ranking
+# Ranking
