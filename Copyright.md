@@ -18,3 +18,7 @@ We take the protection of its copyright very seriously. If We discover that you 
 The name "Solo Carry" shall not be used in advertising or otherwise to promote the sale, use or other dealings in this Software without prior written authorization from [Yang Wang](1527638985@qq.com).
 
 Any unauthorized use may result in violations of copyright laws. [Yang Wang](1527638985@qq.com) reserves the right to take legal action against any individuals, organizations, or entities that breach the copyright of this Software.
+
+# Infringing material
+
+If you become aware of any material on the website that you believe infringes your or any other person's copyright, please report this by email to [Yang Wang](1527638985@qq.com)
