@@ -15,8 +15,9 @@
 
 # QR Code System
 ### Recording QR code through camera
-### Verifying the validity and authenticity of all QR code before adding them into user accounts
-### 
+### Verifying the validity and authenticity of all QR code 
+### Adding verified QR code into user account
+### Analyzing the QR code and add corresponding score into user account
 
 # Ranking
 
