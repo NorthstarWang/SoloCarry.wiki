@@ -234,13 +234,15 @@ Methods:
 
 
 # Controller Classes
-Attribute:  
-* +a:int  
-
-Methods:  
-* +b:constructor()
 
 ### DatabaseController
+Attribute:  
+*-connectionString: String  
+  
+Method:
+* +connectDatabase(connectionString:String)
+* +disconnect()
+
 |Responsibilities | Collaborator |
 | ------------- | ------------- |
 | Connect with external Firebase |UserController|
@@ -252,36 +254,71 @@ Methods:
 ||AuthUtil|
 
 ### UserController
+Method:
+* +addUser(user:User):void
+* +deleteUser(user:User):void
+* +updateUser(user:User):void
+* +getUser(uid:String):User
+
 |Responsibilities | Collaborator |
 | ------------- | ------------- |
 | Connect with the User class to achieve create, update, delete, and read operations in Firebase |User|
 ||DatabaseController|
 
 ### InvitationController
+Method:
+* +addInvitation(inv:Invitation):void
+* +updateInvitation(inv:Invitation):void
+* +getInvitation(user:User):ArrayList<Invitation>
+
 |Responsibilities | Collaborator |
 | ------------- | ------------- |
 | Connect with the Invitation class to achieve create, update, delete, and read operations in Firebase |User|
 ||DatabaseController|
 
 ### FriendController
+Method:
+* +addFriend(friend:Friend):void
+* +deleteFriend(friend:Friend):void
+* +updateFriend(friend:Friend):void
+* +getFriend(user:User):ArrayList<Friend>
+
 |Responsibilities | Collaborator |
 | ------------- | ------------- |
 | Connect with the Friend class to achieve create, update, delete, and read operations in Firebase |User|
 ||DatabaseController|
 
 ### ChatController
+Method:
+* +addChat(chat:Chat):void
+* +deleteChat(chat:Chat):void
+* +updateChat(chat:Chat):void
+* +getChat(user1:User, user2:User):Chat
+
 |Responsibilities | Collaborator |
 | ------------- | ------------- |
 | Connect with  Chat class to achieve create, update, delete, and read operations in Firebase |User|
 ||DatabaseController|
 
 ### CodeController
+Method:
+* +addCode(user:User):void
+* +deleteCode(user:User):void
+* +updateCode(user:User):void
+* +getCode(hashCode;String):Code
+
 |Responsibilities | Collaborator |
 | ------------- | ------------- |
 | Connect with Code class to achieve create, update, delete, and read operations in Firebase |User|
 ||DatabaseController|
 
 ### RankController
+Method:
+* +addRank(rank:Rank):void
+* +deleteRank(range:String):void
+* +updateRank(rank:Rank):void
+* +getRank(range:String):Rank
+
 |Responsibilities | Collaborator |
 | ------------- | ------------- |
 | Connect with the Rank class to achieve create, update, delete, and read operations in Firebase |User|
