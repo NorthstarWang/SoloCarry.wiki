@@ -1,1 +1,1 @@
-To be implemented
+[UI Mockup part2](doc/IMG/UI-mockups+Storyboard.png "UI Mockup")
