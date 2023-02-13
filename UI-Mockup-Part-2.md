@@ -1,1 +1,1 @@
-[UI Mockup part2](doc/IMG/UI-mockups+Storyboard.png "UI Mockup")
+![UI Mockup Part 2](/doc/IMG/UI-mockups+Storyboard.png)
