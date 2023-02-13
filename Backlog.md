@@ -1,3 +1,4 @@
+# Part 2
 US 01.01.01 Add QR Codes to Account for Increased Scores
 
 As a player, I want the ability to add new QR codes to my account, so that I can earn more points and increase my overall score in the QR Code Hunt Game.
