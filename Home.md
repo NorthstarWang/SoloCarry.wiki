@@ -4,3 +4,5 @@ Welcome to the SoloCarry wiki!
 - [Story Board Mockup Part 2](https://github.com/CMPUT301W23T36/SoloCarry/wiki/Story-Board-Mockup#part-2)
 - [CRC Cards Part 2](https://github.com/CMPUT301W23T36/SoloCarry/wiki/CRC-Cards#part-2)
 - [Backlog Part 2](https://github.com/CMPUT301W23T36/SoloCarry/wiki/Backlog#part-2)
+# Part 3
+- [UI Mockup Part 3](https://github.com/CMPUT301W23T36/SoloCarry/wiki/UI-Mockup#part-2)
