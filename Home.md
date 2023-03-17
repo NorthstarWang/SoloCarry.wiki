@@ -6,3 +6,4 @@ Welcome to the SoloCarry wiki!
 - [Backlog Part 2](https://github.com/CMPUT301W23T36/SoloCarry/wiki/Backlog#part-2)
 # Part 3
 - [UI Mockup Part 3](https://github.com/CMPUT301W23T36/SoloCarry/wiki/UI-Mockup#part-2)
+- [UML Part 3](https://github.com/CMPUT301W23T36/SoloCarry.wiki.git)
