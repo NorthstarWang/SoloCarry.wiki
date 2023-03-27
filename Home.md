@@ -7,3 +7,4 @@ Welcome to the SoloCarry wiki!
 # Part 3
 - [UI Mockup Part 3](https://github.com/CMPUT301W23T36/SoloCarry/wiki/UI-Mockup#part-2)
 - [UML Part 3](https://github.com/CMPUT301W23T36/SoloCarry/wiki/UML_Part3)
+# Part 4
