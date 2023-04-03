@@ -9,3 +9,4 @@ Welcome to the SoloCarry wiki!
 - [UML Part 3](https://github.com/CMPUT301W23T36/SoloCarry/wiki/UML_Part3)
 # Part 4
 - [Final UML](https://github.com/CMPUT301W23T36/SoloCarry/wiki/Final-UML)
+- [Story Board Part 4](https://github.com/CMPUT301W23T36/SoloCarry/blob/master/doc/StoryBoard%20Part%204.pdf)
